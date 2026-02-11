@@ -1,0 +1,4 @@
+.env
+.vectorstore
+.myenv
+.__pycache__
